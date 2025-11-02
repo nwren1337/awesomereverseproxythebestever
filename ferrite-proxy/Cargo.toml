@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/ferrite-core",
+  "crates/ferrite-config",
+  "crates/ferrite-obsv",
+  "crates/ferrite-router",
+  "crates/ferrite-client",
+  "crates/ferrite-server",
+  "crates/ferrite-admin",
+  "crates/ferrite-bin",
+]

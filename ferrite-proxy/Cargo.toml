@@ -8,5 +8,5 @@ members = [
   "crates/ferrite-client",
   "crates/ferrite-server",
   "crates/ferrite-admin",
-  "crates/ferrite-bin",
+  "crates/ferrited", "crates/ferritectl",
 ]

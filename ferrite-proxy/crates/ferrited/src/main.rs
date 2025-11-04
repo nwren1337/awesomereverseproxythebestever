@@ -22,7 +22,8 @@ pub fn init_logging() {
 
 #[tokio::main]
 async fn main() -> anyhow::Result<()> {
-    init_logging(); // <-- set global subscriber once
+    init_logging();
+    ferrite_obsv::init_metrics();
     // start server...
     info!("Initializing webserver");
     let addr: SocketAddr = "127.0.0.1:8080".parse()?;
